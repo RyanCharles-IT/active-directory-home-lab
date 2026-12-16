@@ -15,7 +15,7 @@ A Windows Server 2022 Active Directory environment built on Hyper-V to practice 
 ## What I built
 - [x] Created an isolated Internal virtual switch with NAT ([docs](docs/01-virtual-switch.md))
 - [x] Created the DC01 virtual machine
-- [ ] Configured a static IP and DNS on DC01
+- [x] Configured a static IP and DNS on DC01
 - [ ] Installed AD DS and promoted DC01 to a domain controller
 - [ ] Created an OU structure for users, computers and groups
 - [ ] Joined a Windows 11 client to the domain
